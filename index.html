@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/style.css" />
+    <title>three JS</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="bg"></canvas>
+      <main>
+        <header>
+          <div class="logo">NEURAL_VOID</div>
+        </header>
+
+        <section class="hero">
+          <div class="content">
+            <h1 class="glitch-text" data-text="TRANSCEND REALITY">
+              TRANSCEND REALITY
+            </h1>
+            <p>
+              Experience the nexus of digital architecture and immersive 3D
+              space.
+            </p>
+            <div class="cta-group">
+              <button class="primary-btn">INITIALIZE</button>
+              <button class="secondary-btn">PROTOCOLS</button>
+            </div>
+          </div>
+        </section>
+
+        <div class="ui-overlay">
+          <div class="scanline"></div>
+          <div class="corner-border cluster-tl"></div>
+          <div class="corner-border cluster-tr"></div>
+          <div class="corner-border cluster-bl"></div>
+          <div class="corner-border cluster-br"></div>
+          <div class="stats">
+            <div id="status">SYS_ONLINE</div>
+            <div id="coordinate">X: 00.00 Y: 00.00</div>
+          </div>
+        </div>
+      </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
